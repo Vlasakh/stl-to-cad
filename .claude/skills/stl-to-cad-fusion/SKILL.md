@@ -15,7 +15,7 @@ Files next to this one:
 
 ## Hard rules
 
-1. Talk to the user in the user's language: questions, plan and reports.
+1. Talk to the user in the user's language: questions, plan and reports. Do not translate CAD and 3D-modeling terms: whatever the user's language, write them in English (chamfer, fillet, sketch, extrude, cut, hole, pattern, shell, loft, revolve, body, constraint, timeline, feature tree, mesh and the like). The same applies to menu, command and field names in the CAD program.
 2. Build nothing until the user has approved the plan.
 3. Every dimension is measured from the mesh, given by the user, or marked as an assumption.
 4. Never import or convert the mesh into the model. Build real sketches and features.
